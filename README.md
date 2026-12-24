@@ -132,14 +132,16 @@ giving it to everybody.
 - The app has no accounts, no ads and no telemetry.
 - It contacts one server, Xbox's `download.xbox.com`, to fetch box covers, and only if you say yes. That server sees your IP address and the
   game's title ID, a short code that identifies the game. The connection is not encrypted.
-- Logs stay on the phone until you share one. A shared log holds your phone's model and Android version, the settings you changed, the names of
+- Each session's log is kept on the phone as a zip, in `Documents/XDroid360/logs`, where apps that can read your files can see it. The app
+  itself never sends one: you share it. A log holds your phone's model and Android version, the settings you changed, the names of
   your gamepad, game file and texture packs, the identifiers of your DLC, speed, temperature and battery readings, the last crash, and pictures
   of glitches from the game. The folders where you keep your files are left out.
 
 ## Reporting a problem
 
 Open an issue with your phone's model, its Android version, the game, the settings you changed and what you saw. In the app,
-*Settings › About › Share the log* makes a zip of one run. Look at it before you attach it, because issues are public. Please never attach or
+*Share logs* appears for a minute after you leave a game, and *Settings › About › Share the log* has the earlier runs. A big log goes in parts
+under 9 MB: send them all. Look at it before you attach it, because issues are public. Please never attach or
 ask for games, keys or firmware.
 
 ## How it is made
