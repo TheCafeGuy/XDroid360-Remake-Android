@@ -129,6 +129,15 @@ giving it to everybody.
   the game.
 - **Ostrich has no part in XDroid360 Remake** and does not endorse it. If the pack looks wrong in this app, report it here and not to the author.
 
+## A damaged Su-47 Grabacr paint
+
+One copy of an Ace Combat 6 DLC pack that we tested had damaged data in the texture of the Su-47 Grabacr. We repaired it, and every checksum of
+the package is right again. We do not know how many other copies have the same damage.
+
+If the Grabacr looks wrong in your own copy, open an [issue](../../issues) and tell us what you see. We will help you check and repair the
+copy you already have. The DLC is not included or handed out here, repaired or not. Please do not attach game or DLC files to an issue, and do
+not ask for them.
+
 ## Privacy
 
 - The app has no accounts, no ads and no telemetry.
