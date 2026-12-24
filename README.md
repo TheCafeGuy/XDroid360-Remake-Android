@@ -11,6 +11,15 @@
   <a href="#install">Install</a>
 </p>
 
+<p align="center"><img src="images/dogfight.jpg" width="100%" alt="Ace Combat 6 in the emulator: a dogfight full of smoke trails, with a giant aircraft behind"></p>
+<p align="center">
+  <img src="images/airborne-fleet.jpg" width="32%" alt="Flying over a giant aircraft">
+  <img src="images/afterburner.jpg" width="32%" alt="The player's aircraft from behind, with its afterburners lit">
+  <img src="images/anti-ship-missile.jpg" width="32%" alt="An anti-ship missile being fired above the clouds">
+</p>
+<p align="center"><sub>Ace Combat 6: Fires of Liberation, captured in this emulator on a OnePlus 12 and scaled down for this page.
+Game images © Bandai Namco Entertainment, shown only to illustrate compatibility.</sub></p>
+
 XDroid360 Remake is not a traditional emulator. Like others, it answers what a game asks of the console, such as system calls,
 graphics and sound, with native code. It also goes one step further: some of the common routines that games carry inside them, such as
 copying memory or mixing sound, run as native code too. The rest of the game's code, written for the console's PowerPC processor, is
@@ -130,6 +139,9 @@ giving it to everybody.
 - **Ostrich has no part in XDroid360 Remake** and does not endorse it. If the pack looks wrong in this app, report it here and not to the author.
 
 ## A damaged Su-47 Grabacr paint
+
+<p align="center"><img src="images/su-47-hangar.jpg" width="80%" alt="The Su-47 in the game's hangar"></p>
+<p align="center"><sub>The Su-47 in the hangar, captured in this emulator. Game image © Bandai Namco Entertainment.</sub></p>
 
 One copy of an Ace Combat 6 DLC pack that we tested had damaged data in the texture of the Su-47 Grabacr. We repaired it, and every checksum of
 the package is right again. We do not know how many other copies have the same damage.
