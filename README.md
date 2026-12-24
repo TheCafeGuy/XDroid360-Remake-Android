@@ -60,8 +60,10 @@ Read these numbers with care:
 - Resolution matched to your screen, or a fixed one. Anisotropic filtering as the game asks for it, or 4x, 8x or 16x.
 - Screen refresh rate matched to the game, or a fixed one.
 - Save states: five slots, a quick one, and an automatic one when you leave.
-- A quick menu over the game for picture, sound, controls, photos and save states.
+- A quick menu over the game for picture, sound, controls, photos and save states. Changes apply while you play, except for the DLC licence,
+  the language and the driver, which need the game to start again.
 - *Cool phone* lowers the quality while the phone is hot or its battery is almost empty, and brings it back later (on by default).
+  It turns itself off when you change the resolution, frame rate, refresh rate or anisotropic filtering by hand, and you can turn it on again.
 
 **Controls**
 - Bluetooth and USB gamepads, with remapping, dead zones, stick response and vibration.
