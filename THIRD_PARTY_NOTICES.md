@@ -11,8 +11,8 @@ XDroid360 Remake contains or builds on the work below. It is not affiliated with
 | [Rust standard library](https://github.com/rust-lang/rust) and what it links: hashbrown, gimli, addr2line, object, miniz_oxide, adler2, rustc-demangle, foldhash, Unicode data | The runtime of the core | MIT or Apache-2.0; foldhash Zlib; Unicode data Unicode-3.0 |
 | LLVM libc++ and libunwind | libc++ is linked into the Turnip driver and libadrenotools; libunwind into the core | Apache-2.0 WITH LLVM-exception |
 | Khronos Vulkan registry (`vk.xml`) | Our Vulkan bindings are generated from it | Apache-2.0 OR MIT |
-| [AC6_recomp](https://github.com/sal063/AC6_recomp) | Facts about how Ace Combat 6 keeps time; no code | BSD-3-Clause |
-| [GracemeriaRecomp](https://github.com/Dipshet/GracemeriaRecomp) | Facts about how Ace Combat 6 keeps time; no code | None of its files are used |
+| AC6_recomp, by sal063 | Facts about how Ace Combat 6 keeps time; no code | BSD-3-Clause |
+| GracemeriaRecomp, by Dipshet | Facts about how Ace Combat 6 keeps time; no code | None of its files are used |
 
 ## Not included
 

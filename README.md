@@ -171,8 +171,11 @@ keeps its own licences, listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.m
 
 - XDroid360 Remake is not affiliated with or endorsed by Microsoft, Xbox, Bandai Namco or any other game publisher. "Xbox" and "Xbox 360" are
   trademarks of Microsoft Corporation. Game names belong to their owners and are used only to describe compatibility.
-- No games, firmware, console system software, Microsoft source code or development kit files are included.
+- This is an emulator for the console. It is not a port or a recompilation of any game, and it does nothing without your own copy of one.
+- "Ace Combat" is a trademark of Bandai Namco Entertainment.
+- No game files (programs, art, music or DLC), firmware, console system software, Microsoft source code or development kit files are included.
 - Use only games you own and dumped yourself. Piracy is not supported here.
+- Do you hold rights to something here and see a problem? Open an [issue](../../issues) and say what it is. We will look at it promptly.
 
 ## Credits
 
@@ -183,6 +186,6 @@ keeps its own licences, listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.m
 - [Mesa](https://www.mesa3d.org/) and the Turnip developers (MIT), and Brian Degenhardt for a fix that our build carries.
 - [FFmpeg](https://ffmpeg.org/) (LGPL-2.1-or-later), whose WMA Pro decoder was the reference for the console's sound.
 - [libadrenotools](https://github.com/bylaws/libadrenotools) by Billy Laws (BSD-2-Clause), which loads the driver inside the app.
-- [AC6_recomp](https://github.com/sal063/AC6_recomp) and [GracemeriaRecomp](https://github.com/Dipshet/GracemeriaRecomp), for knowledge of how Ace Combat 6 keeps time.
+- AC6_recomp (by sal063) and GracemeriaRecomp (by Dipshet), for knowledge of how Ace Combat 6 keeps time.
 
 Made by TheCafeGuy.
