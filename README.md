@@ -29,7 +29,7 @@ copying memory or mixing sound, run as native code too. The rest of the game's c
 translated for the phone while the game runs. In our Ace Combat 6 measurements, that translated code took a little under half of the
 CPU time.
 
-It is a new program, not an update of [our older emulator](https://github.com/TheCafeGuy/XDroid360), which was called XDroid360 and is a fork of
+It is a new program, not an update of [our older emulator](https://github.com/TheCafeGuy/XDroid360-legacy), which was called XDroid360 and is a fork of
 Xenia Edge. It still owes a lot to Xenia: see [Credits](#credits).
 
 ## Status
