@@ -1,6 +1,6 @@
 # Third-party notices
 
-XDroid360 Remake contains or builds on the work below. It is not affiliated with or endorsed by any of these projects or their authors.
+ARMX360 (until version 0.1, XDroid360 Remake) contains or builds on the work below. It is not affiliated with or endorsed by any of these projects or their authors.
 
 | Work | What it is used for | Licence |
 |---|---|---|
